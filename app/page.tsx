@@ -1,3 +1,4 @@
+import Image from "next/image";
 import HeroCarousel from "../components/heroSection";
 
 export default function HomePage() {
@@ -9,6 +10,26 @@ export default function HomePage() {
         <p style={{ color: "#555", marginTop: "0.5rem" }}>
           Conheça nossos modelos mais procurados
         </p>
+        <div style={{ textAlign: "center", marginTop: "2rem", display:"flex", justifyContent: "space-around"}}>
+          
+          <Image src="/images/Aviador.jpeg"
+          alt="Óculos Aviador"
+          width={400}
+          height={300}
+          />
+          <Image src="/images/Redondo.jpeg"
+          alt="Óculos Redondo"
+          width={400}
+          height={300}
+          />
+          <Image src="/images/QuadradoPreto.jpeg"
+          alt="Óculos Quadrado Preto"
+          width={400}
+          height={300}
+          />
+
+        </div>
+
       </section>
     </div>
   );

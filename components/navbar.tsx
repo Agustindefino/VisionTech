@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 export default function Navbar() {
@@ -11,8 +12,17 @@ export default function Navbar() {
         alignItems: "center",
       }}
     >
-      <div style={{ color: "white" }}>
-        <h1>VisionTech</h1>
+      <div>
+      <Image src="/logo/Vision_tech.png"
+          alt="Logo"
+          width={100}
+          height={90}
+          />
+      {/* <Image src="/logo/VisionTech.png"
+          alt="Logo"
+          width={110}
+          height={100}
+          /> */}
       </div>
       <nav>
         <Link href="/" style={{ marginRight: "1.5rem", color: "white", fontSize: "1.5rem" }}>
@@ -27,6 +37,7 @@ export default function Navbar() {
         <Link href="/admin" style={{ color: "white", fontSize: "1.5rem" }}>
           Admin
         </Link>
+        
       </nav>
     </header>
   );
